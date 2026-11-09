@@ -9,8 +9,6 @@
 #'   at least `ref_area` and `id` columns.
 #' @param ref_quarter Which data to use
 #' @param time_min from which quarter the analysis starts
-#' @param input_sel Path to the directory where input data is stored. Defaults
-#'   to `"M:/nas/Rprod/data/"`.
 #' @param output_sel Path to the directory where output reports should be
 #'   saved. Defaults to `here::here("output", "seas")`.
 #' @param dashboard_sel Path to the Quarto dashboard template. Defaults to

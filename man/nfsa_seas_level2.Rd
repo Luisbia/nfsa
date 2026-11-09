@@ -34,6 +34,8 @@ at least \code{ref_area} and \code{id} columns.}
 \item{time_min}{The earliest quarter to include in the analysis. Defaults to
 \code{"1999-Q1"}. Only applied when \code{mode = "country"}.}
 
+\item{output_sel}{Directory in which the files are written.}
+
 \item{dashboard_sel}{Path to the Quarto dashboard template. Defaults to
 \code{here::here("assets", "level2_eurostat_short.qmd")}.}
 

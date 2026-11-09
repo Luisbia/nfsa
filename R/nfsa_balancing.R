@@ -13,8 +13,8 @@
 #'   `NULL` selects a floor from the nonzero observations.
 #' @param weight_rules Data frame with `match_type`, `pattern`, and `weight`
 #'   columns defining adjustment penalties. Use `NULL` or zero rows for unit weights.
-#' @param osqp_eps_abs Absolute OSQP convergence tolerance; defaults to `1e-6`.
-#' @param osqp_eps_rel Relative OSQP convergence tolerance; defaults to `1e-6`.
+#' @param osqp_eps_abs Absolute OSQP convergence tolerance; defaults to `1e-3`.
+#' @param osqp_eps_rel Relative OSQP convergence tolerance; defaults to `1e-3`.
 #' @param osqp_max_iter Maximum OSQP iterations; defaults to `10000000L`.
 #' @param osqp_verbose Logical; whether OSQP prints solver progress. Defaults to `FALSE`.
 #' @param check_tolerance Positive numeric tolerance for post-solve constraint

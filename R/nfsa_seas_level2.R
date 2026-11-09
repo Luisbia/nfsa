@@ -15,6 +15,7 @@
 #'   \code{mode = "country"}.
 #' @param time_min The earliest quarter to include in the analysis. Defaults to
 #'   \code{"1999-Q1"}. Only applied when \code{mode = "country"}.
+#' @param output_sel Directory in which the files are written.
 #' @param ref_quarter Which data to use
 #' @param dashboard_sel Path to the Quarto dashboard template. Defaults to
 #'   \code{here::here("assets", "level2_eurostat_short.qmd")}.

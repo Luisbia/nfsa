@@ -81,7 +81,7 @@ nfsa_read_eurobase <- function(
     path     = "I:/econ/NFSA/ref/sent2eurobase/"
 ) {
 
-  library(tidyverse)
+
   # --- Input validation -------------------------------------------------------
   time_min <- lubridate::as_date(time_min)  # accept both strings and Date objects
   time_max <- lubridate::as_date(time_max)

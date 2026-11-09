@@ -14,13 +14,11 @@
 #'   in the specified output directory with the naming format: "{area}_{quarter}_comext.csv".
 #'
 #' @examples
-#' \dontrun{
 #' # Example usage for EA20 in 2023 Q4
 #' nfsa_comext(area = "EA21", quarter = "2025Q4", output_sel = "path/to/output/")
 #'
 #' # Example usage for EU27 in 2024 Q1
 #' nfsa_comext(area = "EU27", quarter = "2024Q1", output_sel = "path/to/output/")
-#' }
 #'
 #' @importFrom cli cli_abort cli_alert_info cli_alert_success cli_progress_step
 #' @importFrom dplyr bind_rows case_when filter group_by if_else mutate select summarise tally

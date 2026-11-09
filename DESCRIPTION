@@ -35,7 +35,10 @@ Imports:
     SAvalidation,
     gridExtra,
     readr,
-    magrittr
+    magrittr,
+    Matrix,
+    osqp,
+    seastests
 NeedsCompilation: no
 Packaged: 2026-10-14; biedmlu
 Config/roxygen2/version: 8.1.1
