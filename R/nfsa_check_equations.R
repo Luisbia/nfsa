@@ -554,6 +554,7 @@ nfsa_check_equations <- function(
           lhs_values = lhs_text,
           rhs_values = rhs_text,
           difference = violation[failed],
+          item = instance$fill_value,
           stringsAsFactors = FALSE
         )
       }

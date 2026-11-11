@@ -41,7 +41,7 @@ nfsa_loaded <- function(country,
 
  country <- dplyr::if_else(country == "GR", "EL", country)
 
-  base_path <- file.path("I:/econ/NFSA/LOG")
+  base_path <- file.path("//fame9prod.cc.cec.eu.int/fame-estat/econ/NFSA/LOG")
 
 
   # Build country pattern for faster file filtering

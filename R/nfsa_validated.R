@@ -32,7 +32,7 @@ nfsa_validated <- function(time_min = lubridate::ymd(lubridate::today()),
                             time_max = lubridate::ymd(lubridate::today())){
 
   cli::cli_progress_message("Searching for files in the server...")
-  validated <- list.files("I:/econ/NFSA/VALID/results/",
+  validated <- list.files("//fame9prod.cc.cec.eu.int/fame-estat/econ/NFSA/VALID/results",
                           full.names = TRUE,
                           pattern = "^valid_data2vintage_",
                           recursive = FALSE) |>
