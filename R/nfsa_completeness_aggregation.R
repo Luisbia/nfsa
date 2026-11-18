@@ -26,7 +26,7 @@ nfsa_completeness_aggregation <- function(data,
                                           end_quarter,
                                           requirements = "M:/nas/Rprod/assets/completeness_aggregation.xlsx") {
 
-  country <- unique(dat$ref_area)
+  country <- unique(data$ref_area)
   lookup <- nfsa::nfsa_sto_lookup
 
   # Initialize dat_missing to avoid scope issues

@@ -29,7 +29,7 @@
 #' # Display the first few rows of the data
 #' head(nfsa_data)
 #' }
-nfsa_read_xlsx_csv <- function(file,
+nfsa_read_xlsx_csv <- function(file = "I:/econ/NFSA/OUTPUT/NASEC_T0801_Q_PL_2026_0002_V0002.xml.csv",
                                full = FALSE){
 
   data <- readr::read_delim(file,
@@ -48,12 +48,12 @@ nfsa_read_xlsx_csv <- function(file,
     data <- data |>
       dplyr::select(ref_area,id,adjustment,time_period,obs_value)
   }
-  if (stringr::str_detect(head(data$time_period,n=1),"Q") == TRUE){
-    data <- data |>
-      dplyr::mutate(time_period = paste0(stringr::str_sub(time_period,1,4),
-                                         "-",
-                                         stringr::str_sub(time_period,5,6)))
-  }
+  # if (stringr::str_detect(head(data$time_period,n=1),"Q") == TRUE){
+  #   data <- data |>
+  #     dplyr::mutate(time_period = paste0(stringr::str_sub(time_period,1,4),
+  #                                        "-",
+  #                                        stringr::str_sub(time_period,5,6)))
+  # }
 
   return(data)
 }

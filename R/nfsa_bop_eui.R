@@ -53,7 +53,7 @@
 nfsa_bop_eui <- function(output_sel) {
 
 ## Annual data
-eui_a <-get_eurostat_data("bop_euins6_a",
+eui_a <-restatapi::get_eurostat_data("bop_euins6_a",
                       filters=list(sectpart = "S1",
                                    partner="WORLD",
                                    geo = "EUI_X_EAI",
@@ -70,7 +70,7 @@ eui_a <-get_eurostat_data("bop_euins6_a",
          ref_sector = if_else(ref_sector == "S12M","S12", ref_sector))
 
 ## Quarterly data
-eui_q <-get_eurostat_data("bop_euins6_q",
+eui_q <-restatapi::get_eurostat_data("bop_euins6_q",
                           filters=list(sectpart = "S1",
                                        partner="WORLD",
                                        geo = "EUI_X_EAI",
