@@ -29,7 +29,7 @@
 #' # Display the first few rows of the data
 #' head(nfsa_data)
 #' }
-nfsa_read_xlsx_csv <- function(file = "I:/econ/NFSA/OUTPUT/NASEC_T0801_Q_PL_2026_0002_V0002.xml.csv",
+nfsa_read_xlsx_csv <- function(file ,
                                full = FALSE){
 
   data <- readr::read_delim(file,
