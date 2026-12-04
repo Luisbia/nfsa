@@ -45,9 +45,9 @@ nfsa_T0801_BOP <- function(data,
                           ){
 
 
-country <- sort(unique(dat$ref_area))
+country <- sort(unique(data$ref_area))
 
-  nfsa_data <- dat |>
+  nfsa_data <- data |>
     dplyr::select(ref_area,id,time_period,qsa = obs_value) |>
     dplyr::mutate(qsa = round(qsa,2))
 
@@ -76,7 +76,7 @@ country <- sort(unique(dat$ref_area))
     return(bop_data)
   }
 
-  bop_data <- map(bop_files,read_bop_files) |>
+  bop_data <- purrr::map(bop_files,read_bop_files) |>
     purrr::list_rbind()|>
     dplyr::mutate(ref_area = dplyr::if_else(ref_area == "GR", "EL", ref_area)) |>
     nfsa::nfsa_unite_id()

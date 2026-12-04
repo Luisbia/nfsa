@@ -46,11 +46,11 @@
 #'quarterly_sca <- nfsa_get_data(country = "EE", table = "T0801SA",ref_period = "2026_0002")
 #'annual <- nfsa_get_data(country = "EE", table = "T0800",ref_period = "2025_0000")
 
-#'nfsa_quartely_annual(quarterly_nsa,
+#'nfsa_quarterly_annual(quarterly_nsa,
 #'                     annual) |>
 #'  dplyr::filter(!stringr::str_detect(id,"B9X9F"))
 #'
-#'nfsa_quartely_annual(quarterly_sca,
+#'nfsa_quarterly_annual(quarterly_sca,
 #'                     annual)
 #' }
 #'
@@ -58,7 +58,7 @@
 #' @importFrom dplyr distinct filter group_by if_else join_by left_join mutate n rename select ungroup
 #' @importFrom stringr str_detect str_sub
 #' @export
-nfsa_quartely_annual <- function(df_q,
+nfsa_quarterly_annual <- function(df_q,
                                  df_a,
                                  abs_threshold = 5,
                                  rel_threshold = 1) {

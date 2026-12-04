@@ -4,10 +4,7 @@
 \alias{nfsa_read_xlsx_csv}
 \title{Reads and cleans NFSA data from a semicolon-separated CSV file.}
 \usage{
-nfsa_read_xlsx_csv(
-  file = "I:/econ/NFSA/OUTPUT/NASEC_T0801_Q_PL_2026_0002_V0002.xml.csv",
-  full = FALSE
-)
+nfsa_read_xlsx_csv(file, full = FALSE)
 }
 \arguments{
 \item{file}{A character string specifying the path to the CSV file.}
